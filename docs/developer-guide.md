@@ -44,6 +44,13 @@ See [adding-a-design.md](adding-a-design.md). The short version: put traced outl
 
 The applique mentor persona and all rules used to build these templates are saved in [studio/](../studio/README.md), so the workflow can be restored on any machine or AI account.
 
+## Keeping the front door consistent
+
+The home page is written for sewists. Rules are in `studio/HOUSE-RULES.md` under "Look and voice". Two scripts keep it from drifting:
+
+- `python tools/build_banner.py` rebuilds `docs/images/banner.png` (edit `FEATURED` to change the three designs shown).
+- `python tools/check_repo.py` fails on emojis, missing design files, a design README without its top line, and generated pages that are out of date. Run it before every push.
+
 ## Publishing the interactive gallery
 
 In the repo settings, open Pages and publish from the `main` branch, root folder. The gallery is `index.html`. Pages on a private repo needs a paid GitHub plan. `GALLERY.md` works without Pages.

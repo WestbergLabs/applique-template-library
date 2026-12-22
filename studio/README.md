@@ -33,7 +33,7 @@ python tools/render_template.py templates/seasonal/winter-holidays/christmas-tre
 
 ### 3. Make a template
 
-Attach a photo and say the finished width or include a ruler in the picture. The assistant follows `SKILL.md` to trace pieces into `source/pattern.json`, renders with `tools/render_template.py`, files the design under `templates/<category>/<slug>/`, and runs `tools/build_index.py`. See `docs/adding-a-design.md` for the full folder checklist.
+Attach a photo and say the finished width or include a ruler in the picture. The assistant follows `SKILL.md` to trace pieces into `source/pattern.json`, renders with `tools/render_template.py`, files the design under `templates/<category>/<slug>/`, runs `tools/build_index.py`, then `tools/check_repo.py`. See `docs/adding-a-design.md` for the full folder checklist.
 
 ## Keeping this backup current
 

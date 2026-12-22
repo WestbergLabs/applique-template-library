@@ -33,7 +33,7 @@ This writes the PDF, the SVG and `preview.png` next to the design folder content
 Copy the Santa `design.json` and edit it: name, category, summary, tags, sizes, piece count, difficulty.
 
 ## 5. Add a README
-Copy the Santa design README. Record fabrics, finished size and any notes.
+Copy the Santa design README. Keep its first line (Download the PDF, Cut file, Back to the gallery) and write in plain words for sewists: no emojis, no technical terms. Record fabrics, finished size and any notes.
 
 ## 6. Rebuild the index
 ```
@@ -56,3 +56,9 @@ Designs traced from someone else's sheet are personal use only. Put the source s
 - Print one tile and check the outlines against the real piece.
 - Fuse a test shape on scrap fabric.
 - Set `status` in design.json to `tested` once all three are done.
+
+## 7. Check
+```
+python tools/check_repo.py
+```
+This fails if a design is missing a file or its README top line, if an emoji slipped in, or if the generated pages are out of date. Fix what it lists, then commit.
