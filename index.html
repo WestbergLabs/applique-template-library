@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Applique Template Library</title>
+<style>
+:root{--bg:#faf7f2;--ink:#2b2622;--mut:#6d655d;--card:#fff;--line:#e4ddd2;--acc:#a8362e}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1a17;--ink:#f1ece4;--mut:#a79e93;--card:#272320;--line:#3a342f;--acc:#e0766d}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{padding:2.5rem 1.25rem 1rem;max-width:1100px;margin:auto}h1{margin:0;font-size:1.9rem}
+header p{color:var(--mut);margin:.3rem 0 1rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem}nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);
+padding:.35rem .8rem;border-radius:999px;cursor:pointer;font:inherit}nav button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+main{max-width:1100px;margin:auto;padding:1rem 1.25rem 3rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem}
+.card img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:8px}
+.card h2{font-size:1.1rem;margin:.7rem 0 .1rem}.meta{color:var(--mut);font-size:.85rem;margin:0 0 .4rem}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:0 .5rem;margin:0 .25rem .25rem 0;color:var(--mut)}
+.dl a{color:var(--acc);margin-right:.9rem;font-weight:600;text-decoration:none}
+footer{max-width:1100px;margin:auto;padding:0 1.25rem 2rem;color:var(--mut);font-size:.85rem}
+</style></head><body>
+<header><h1>Applique Template Library</h1>
+<p>Print-ready fusible applique patterns for shirts, sweaters and quilts. Print at 100% and check the test square first.</p>
+<nav><button data-filter="all" class="on">All</button><button data-filter="Seasonal / Winter holidays">Seasonal / Winter holidays</button></nav></header>
+<main id="grid"><article class="card" data-cat="Seasonal / Winter holidays"><a href="templates/seasonal/winter-holidays/santa-hat-and-beard/"><img src="templates/seasonal/winter-holidays/santa-hat-and-beard/preview.png" alt="Santa Hat and Beard preview" loading="lazy"></a><h2>Santa Hat and Beard</h2><p class="meta">Seasonal / Winter holidays &middot; 11.3 x 14.3 in &middot; 5 pieces &middot; Easy to medium</p><p>Five-piece Santa face: plaid hat, holly cuff, green pom-pom, mustache and beard. Made for sweatshirts and sweaters.</p><p><span class="tag">christmas</span> <span class="tag">santa</span> <span class="tag">sweatshirt</span> <span class="tag">raw-edge fusible</span></p><p class="dl"><a href="templates/seasonal/winter-holidays/santa-hat-and-beard/santa-hat-and-beard-template.pdf">PDF pattern</a> <a href="templates/seasonal/winter-holidays/santa-hat-and-beard/santa-hat-and-beard-pieces.svg">SVG cut file</a></p></article></main>
+<footer>Released under CC0 1.0 (public domain). See LICENSE. <a href="docs/printing-guide.md">Printing guide</a></footer>
+<script>
+document.querySelectorAll('nav button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('nav button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+var f=b.dataset.filter;document.querySelectorAll('.card').forEach(function(c){c.style.display=(f==='all'||c.dataset.cat===f)?'':'none'})})});
+</script></body></html>

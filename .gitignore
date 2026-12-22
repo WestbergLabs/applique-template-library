@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# source photos stay local, not in the repo
+*.heic
+*.jpg
+*.jpeg
+source/photos/
+_p2*.png
