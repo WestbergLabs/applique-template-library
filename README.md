@@ -7,7 +7,7 @@ Every design ships as:
 - an SVG cut file at true size for cutting machines
 - a preview image and a README with fabrics, finished size and notes
 
-Browse the gallery on the GitHub Pages site for this repo, pick a category below, or see the [full list](templates/INDEX.md).
+**[Browse the picture gallery](GALLERY.md)**, pick a category below, or see the [full list](templates/INDEX.md).
 
 ## Designs
 
