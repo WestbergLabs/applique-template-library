@@ -15,9 +15,11 @@ Top-level fields:
 - `title`, `slug`, `subtitle`
 - `width_in`, `height_in`: overall design size at 100%
 - `tile_origin_in`: `[x, y]` offset of the design on the tiled sheet. Choose values that keep labels and small pieces off the tile joins.
+- `placement_scale`: optional, size of the page 2 guide (default `0.6`)
+- `number_only_labels`: optional, `true` for tiny pieces so only the piece number is printed
 - `small_scale`: optional, for example `0.6` to add a one-sheet small size
 - `placement_note`, `footer_note`
-- `pieces`: one entry per piece, in stacking order (bottom layer first), with `key`, `number`, `name`, `fabric`, `note`, `fill` (hex), `light_text`, `label_dy_in`, `qty`
+- `pieces`: one entry per piece, in stacking order (bottom layer first), with `key`, `number`, `name`, `fabric`, `note`, `fill` (hex), `light_text`, `label_dx_in` and `label_dy_in` (optional label offsets), `qty`
 - `outlines`: for each piece key, `fin` (finished edge) and `cut` (cut line including 1/4 in tuck-under), as lists of `[x, y]` points in inches from the top left of the design
 
 ## 3. Render

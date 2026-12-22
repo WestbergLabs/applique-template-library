@@ -118,7 +118,7 @@ def page_instructions(c, d, ntiles, small_page):
 
 def page_placement(c, d):
     W, H = d["width_in"], d["height_in"]; pieces = d["pieces"]
-    sc = 0.60
+    sc = d.get("placement_scale", 0.60)
     c.setFont("Helvetica-Bold", 16); c.drawString(M, PH - 52, "Placement guide (right-reading)")
     c.setFont("Helvetica", 9.5)
     c.drawString(M, PH - 68, "Shown at %d%% of actual size. Not for tracing. Use to position pieces on the garment." % (sc * 100))
@@ -132,7 +132,8 @@ def page_placement(c, d):
         cx, cy = centroid(outline(d, p["key"], "fin")); cx += p.get("label_dx_in", 0); cy += p.get("label_dy_in", 0) * 0.9
         c.setFillColor(white if p.get("light_text") else black)
         c.setFont("Helvetica-Bold", 14); c.drawCentredString(tx(cx), ty(cy) - 5, str(p["number"]))
-        c.setFont("Helvetica", 8); c.drawCentredString(tx(cx), ty(cy) - 16, p["name"])
+        if not d.get("number_only_labels"):
+            c.setFont("Helvetica", 8); c.drawCentredString(tx(cx), ty(cy) - 16, p["name"])
     c.setFillColor(black); c.setFont("Helvetica", 9)
     order = ", ".join("%d %s" % (p["number"], p["name"]) for p in pieces)
     c.drawString(M, 34, "Stacking order: %s." % order)
@@ -173,8 +174,10 @@ def pages_tiles(c, d):
             for p in pieces:
                 cx, cy = centroid(outline(d, p["key"], "cut")); cx += p.get("label_dx_in", 0); cy += p.get("label_dy_in", 0)
                 c.setFillColor(black); c.setFont("Helvetica-Bold", 15); c.drawCentredString(tx(cx), ty(cy) - 4, str(p["number"]))
-                c.setFont("Helvetica", 9); c.drawCentredString(tx(cx), ty(cy) - 16, "%s  (cut %d)" % (p["name"], p.get("qty", 1)))
-                c.setFont("Helvetica", 7.5); c.drawCentredString(tx(cx), ty(cy) - 26, p["fabric"])
+                if not d.get("number_only_labels"):
+                    c.setFont("Helvetica", 9); c.drawCentredString(tx(cx), ty(cy) - 16, "%s  (cut %d)" % (p["name"], p.get("qty", 1)))
+                if not d.get("number_only_labels"):
+                    c.setFont("Helvetica", 7.5); c.drawCentredString(tx(cx), ty(cy) - 26, p["fabric"])
             c.restoreState(); c.showPage()
     return rows * cols
 
@@ -196,7 +199,8 @@ def page_small(c, d):
     for p in pieces:
         cx, cy = centroid(outline(d, p["key"], "cut")); cx += p.get("label_dx_in", 0); cy += p.get("label_dy_in", 0)
         c.setFillColor(black); c.setFont("Helvetica-Bold", 13); c.drawCentredString(tx(cx), ty(cy) - 4, str(p["number"]))
-        c.setFont("Helvetica", 8); c.drawCentredString(tx(cx), ty(cy) - 14, "%s (cut %d)" % (p["name"], p.get("qty", 1)))
+        if not d.get("number_only_labels"):
+            c.setFont("Helvetica", 8); c.drawCentredString(tx(cx), ty(cy) - 14, "%s (cut %d)" % (p["name"], p.get("qty", 1)))
     c.setFont("Helvetica", 8)
     c.drawString(M, 18, "Actual size. Check:"); c.line(M + 75, 21, M + 147, 21); c.line(M + 75, 18, M + 75, 24); c.line(M + 147, 18, M + 147, 24)
     c.drawString(M + 152, 18, "= 1 in. Small design: %.1f x %.1f in." % (W * sc, H * sc))
@@ -239,7 +243,7 @@ def main(argv):
         got = next(out.glob("_p2*.png")); got.replace(out / "preview.png")
         try:  # crop the preview to the design, dropping the page title and footer text
             from PIL import Image
-            k = 70 / 72.0; sc = 0.60; pad = 12
+            k = 70 / 72.0; sc = d.get("placement_scale", 0.60); pad = 12
             ox = (PW - W * 72 * sc) / 2; top = 100
             box = (int((ox) * k) - pad, int(top * k) - pad,
                    int((ox + W * 72 * sc) * k) + pad, int((top + H * 72 * sc) * k) + pad)
