@@ -1,10 +1,10 @@
-# 🧵 Pattern Gallery
+# Pattern Gallery
 
 Tap any picture to open its pattern. Each page has a big **Download the PDF** link at the top.
 
 [Back to the home page](README.md)
 
-## 🌸 Florals and nature
+## Florals and nature
 
 <table>
 <tr>
@@ -12,7 +12,7 @@ Tap any picture to open its pattern. Each page has a big **Download the PDF** li
 </tr>
 </table>
 
-## 🎄 Seasonal / Winter holidays
+## Seasonal / Winter holidays
 
 <table>
 <tr>

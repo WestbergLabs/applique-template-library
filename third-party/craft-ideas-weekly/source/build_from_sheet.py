@@ -133,7 +133,7 @@ def build(slug, title, page, tuck, items, tags, pages):
     rows = "\n".join("| %d | %s | %s |" % (p["number"], p["name"], p["note"]) for p in pieces)
     (out / "README.md").write_text("""# %s
 
-**[⬇️ Download the PDF](%s-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](%s-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](%s)
+**[Download the PDF](%s-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](%s-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](%s)
 
 %d-piece raw-edge fusible applique from the free Craft Ideas Weekly Christmas sheet. **Personal use only. Not for resale. Not CC0.** See [the notice](%s).
 

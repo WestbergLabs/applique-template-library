@@ -1,6 +1,6 @@
 # Christmas Tree with Star
 
-**[⬇️ Download the PDF](christmas-tree-with-star-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](christmas-tree-with-star-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](../../../../GALLERY.md)
+**[Download the PDF](christmas-tree-with-star-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](christmas-tree-with-star-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](../../../../GALLERY.md)
 
 Seven-piece raw-edge fusible applique tree for sweatshirts and tees. Five ruffled tiers alternate between a camo-green print and a green swirl, over a brown trunk, topped with a golden star.
 

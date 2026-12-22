@@ -51,11 +51,9 @@ def gallery_md(ds, cols=4):
     groups = {}
     for d in ds:
         groups.setdefault(d["category"], []).append(d)
-    EMOJI = {"winter": "🎄", "floral": "🌸", "valentine": "💝", "spring": "🐣", "summer": "🎆", "fall": "🎃", "animal": "🐾", "kid": "🧸", "sport": "⚽", "letter": "🔤"}
-    out = ["# 🧵 Pattern Gallery", "", "Tap any picture to open its pattern. Each page has a big **Download the PDF** link at the top.", "", "[Back to the home page](README.md)", ""]
+    out = ["# Pattern Gallery", "", "Tap any picture to open its pattern. Each page has a big **Download the PDF** link at the top.", "", "[Back to the home page](README.md)", ""]
     for cat, items in sorted(groups.items()):
-        em = next((v for k, v in EMOJI.items() if k in cat.lower()), "✨")
-        out += ["## %s %s" % (em, cat), "", "<table>"]
+        out += ["## %s" % cat, "", "<table>"]
         for i in range(0, len(items), cols):
             out.append("<tr>")
             for d in items[i:i + cols]:
@@ -71,43 +69,64 @@ def gallery(ds):
     cards = []
     for d in ds:
         base = "%s/%s" % (d["_dir"], d["slug"])
-        tags = " ".join('<span class="tag">%s</span>' % html.escape(t) for t in d.get("tags", []))
         cards.append(
             '<article class="card" data-cat="%s">'
-            '<a href="%s/"><img src="%s/preview.png" alt="%s preview" loading="lazy"></a>'
-            "<h2>%s</h2><p class=\"meta\">%s &middot; %s in &middot; %d pieces &middot; %s</p>"
-            "<p>%s</p><p>%s</p>"
-            '<p class="dl"><a href="%s-template.pdf">PDF pattern</a> <a href="%s-pieces.svg">SVG cut file</a></p></article>' % (
-                html.escape(d["category"]), d["_dir"], d["_dir"], html.escape(d["name"]), html.escape(d["name"]),
-                html.escape(d["category"]), html.escape(d["finished_size_in"]), d["pieces"], html.escape(d["difficulty"]),
-                html.escape(d.get("summary", "")), tags, base, base))
+            '<a class="pic" href="%s/"><img src="%s/preview.png" alt="%s" loading="lazy"></a>'
+            '<div class="body"><h2><a href="%s/">%s</a></h2>'
+            '<p class="meta">%s in &middot; %d pieces &middot; %s</p>'
+            '<p class="sum">%s</p>'
+            '<p class="dl"><a class="btn" href="%s-template.pdf">Download the PDF</a>'
+            '<a class="alt" href="%s-pieces.svg">Cut file</a></p></div></article>' % (
+                html.escape(d["category"]), d["_dir"], d["_dir"], html.escape(d["name"]), d["_dir"], html.escape(d["name"]),
+                html.escape(d["finished_size_in"]), d["pieces"], html.escape(d["difficulty"]),
+                html.escape(d.get("summary", "")), base, base))
     cats = sorted({d["category"] for d in ds})
-    buttons = '<button data-filter="all" class="on">All</button>' + "".join(
+    buttons = '<button data-filter="all" class="on">All patterns</button>' + "".join(
         '<button data-filter="%s">%s</button>' % (html.escape(c), html.escape(c)) for c in cats)
     page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Applique Template Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#faf7f2;--ink:#2b2622;--mut:#6d655d;--card:#fff;--line:#e4ddd2;--acc:#a8362e}
-@media (prefers-color-scheme:dark){:root{--bg:#1d1a17;--ink:#f1ece4;--mut:#a79e93;--card:#272320;--line:#3a342f;--acc:#e0766d}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
-header{padding:2.5rem 1.25rem 1rem;max-width:1100px;margin:auto}h1{margin:0;font-size:1.9rem}
-header p{color:var(--mut);margin:.3rem 0 1rem}
-nav{display:flex;flex-wrap:wrap;gap:.5rem}nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);
-padding:.35rem .8rem;border-radius:999px;cursor:pointer;font:inherit}nav button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-main{max-width:1100px;margin:auto;padding:1rem 1.25rem 3rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem}
-.card img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:8px}
-.card h2{font-size:1.1rem;margin:.7rem 0 .1rem}.meta{color:var(--mut);font-size:.85rem;margin:0 0 .4rem}
-.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:0 .5rem;margin:0 .25rem .25rem 0;color:var(--mut)}
-.dl a{color:var(--acc);margin-right:.9rem;font-weight:600;text-decoration:none}
-footer{max-width:1100px;margin:auto;padding:0 1.25rem 2rem;color:var(--mut);font-size:.85rem}
+:root{--bg:#f4ecdf;--paper:#fffdf9;--ink:#3b2b25;--mut:#7a665c;--line:#e3d6c3;--acc:#b5523b;--acc2:#7f9a7b}
+@media (prefers-color-scheme:dark){:root{--bg:#211a17;--paper:#2b2320;--ink:#f3eadf;--mut:#b5a595;--line:#43372f;--acc:#e08a70;--acc2:#93ad8f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+.hero{padding:2.5rem 0 1rem}
+.frame{border:3px dashed var(--acc);border-radius:6px;padding:2.2rem 2rem;text-align:center;background:transparent}
+h1{font:700 clamp(2.1rem,6vw,3.4rem)/1.1 Lora,Georgia,serif;margin:0 0 .5rem}
+.tag{font-size:1.15rem;color:var(--mut);margin:0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0 0;padding:0;list-style:none;counter-reset:s;text-align:left}
+.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem 1rem 3.2rem;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:1rem;top:.85rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;text-align:center;line-height:1.7rem;font-size:.95rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.75rem 0 1.25rem}
+nav button{font:inherit;font-size:.95rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:.4rem 1rem;cursor:pointer}
+nav button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.25rem;padding-bottom:2rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.pic{display:flex;align-items:center;justify-content:center;background:#fff;height:240px;padding:.75rem;border-bottom:1px dashed var(--line)}
+.pic img{max-width:100%;max-height:100%;object-fit:contain}
+.body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card h2{font:700 1.25rem/1.25 Lora,Georgia,serif;margin:0 0 .25rem}.card h2 a{text-decoration:none}
+.meta{color:var(--mut);font-size:.88rem;margin:0 0 .5rem}.sum{font-size:.95rem;margin:0 0 1rem;flex:1}
+.dl{display:flex;gap:.6rem;align-items:center;margin:0}
+.btn{background:var(--acc);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;padding:.5rem .9rem;border-radius:6px}
+.alt{font-size:.9rem;color:var(--mut)}
+footer{border-top:3px dashed var(--line);padding:1.5rem 0 2.5rem;color:var(--mut);font-size:.9rem;text-align:center}
 </style></head><body>
-<header><h1>Applique Template Library</h1>
-<p>Print-ready fusible applique patterns for shirts, sweaters and quilts. Print at 100% and check the test square first.</p>
-<nav>%BUTTONS%</nav></header>
-<main id="grid">%CARDS%</main>
-<footer>Released under CC0 1.0 (public domain), except the Craft Ideas Weekly designs, which are personal use only. See LICENSE and third-party/. <a href="docs/printing-guide.md">Printing guide</a></footer>
+<header class="hero"><div class="wrap"><div class="frame">
+<h1>Applique Template Library</h1>
+<p class="tag">Free patterns to print at home. Trace, fuse, stitch.</p>
+<ol class="steps">
+<li><b>Pick a pattern.</b> Tap its Download the PDF button.</li>
+<li><b>Print page 1 first</b> at Actual Size. The square should measure 2 inches.</li>
+<li><b>Trace, fuse, stitch.</b> Page 1 walks you through every step.</li>
+</ol></div></div></header>
+<main class="wrap"><nav>%BUTTONS%</nav>
+<div id="grid">%CARDS%</div></main>
+<footer><div class="wrap">New to applique? Read <a href="docs/applique-basics.md">the basics</a> and the <a href="docs/printing-guide.md">printing guide</a>. Most designs are CC0. Designs marked personal use only are not.</div></footer>
 <script>
 document.querySelectorAll('nav button').forEach(function(b){b.addEventListener('click',function(){
 document.querySelectorAll('nav button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');

@@ -1,52 +1,50 @@
-<h1 align="center">🧵 Applique Template Library</h1>
-
-<p align="center"><em>Cute, print-at-home applique patterns for shirts, sweatshirts, sweaters and quilts.<br>Pick one, print it, trace it, stitch it.</em></p>
-
 <p align="center">
-  <a href="templates/seasonal/winter-holidays/reindeer-face/"><img src="templates/seasonal/winter-holidays/reindeer-face/preview.png" height="230" alt="Reindeer face"></a>
-  &nbsp;
-  <a href="templates/seasonal/winter-holidays/christmas-tree-with-star/"><img src="templates/seasonal/winter-holidays/christmas-tree-with-star/preview.png" height="230" alt="Christmas tree with star"></a>
-  &nbsp;
-  <a href="templates/seasonal/winter-holidays/santa-hat-and-beard/"><img src="templates/seasonal/winter-holidays/santa-hat-and-beard/preview.png" height="230" alt="Santa hat and beard"></a>
+  <a href="GALLERY.md"><img src="docs/images/banner.png" alt="Applique Template Library. Free patterns to print at home. Trace, fuse, stitch." width="100%"></a>
 </p>
 
-<h3 align="center">👉 <a href="GALLERY.md">See all the patterns</a> 👈</h3>
+<p align="center">
+  <a href="GALLERY.md"><b>See all the patterns</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="#how-to-get-a-pattern">How to get one</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="docs/applique-basics.md">New to applique</a>
+</p>
 
-<p align="center"><sub>No account or sign-in needed. Just tap a picture.</sub></p>
+<p align="center"><sub>No account or sign-in needed. Tap a picture to get started.</sub></p>
 
----
+<p align="center"><img src="docs/images/stitch.svg" width="100%" alt=""></p>
 
-## 🌟 Getting a pattern in 3 taps
+## How to get a pattern
 
-1. **Tap a picture** in the [gallery](GALLERY.md).
-2. **Tap "Download the PDF"** at the top of the design page. It opens in your browser.
-3. **Print it** from your browser's print button, or save it to your phone or computer first.
+1. Open the **[gallery](GALLERY.md)** and tap a picture.
+2. At the top of the page, tap **Download the PDF**. It opens right in your browser.
+3. Print it from your browser, or save it to your phone or computer first.
 
-Want everything at once? Tap the green **Code** button at the top of this page, then **Download ZIP**.
+Want every pattern at once? Tap the green **Code** button at the top of this page, then **Download ZIP**.
 
-## 🖨️ Printing it right
+<p align="center"><img src="docs/images/stitch.svg" width="100%" alt=""></p>
 
-- Print **page 1 by itself** first. The square on it should measure exactly **2 inches**.
-- Choose **Actual Size** or **100%**. Please skip "Fit to page" or "Shrink", which makes patterns too small.
+## Printing it right
+
+Print **page 1 by itself** first. The square on it should measure exactly **2 inches**. If it does not, your printer is resizing the page.
+
+- Choose **Actual Size** or **100%**. Please skip "Fit to page" and "Shrink".
 - Use plain **US letter** paper. Everything stays inside a half-inch margin, so nothing gets cut off.
+- Please do not run fusible web through a **laser printer**. Print on plain paper and trace by hand. The [printing guide](docs/printing-guide.md) explains why.
 
-## ✂️ What you'll need
+<p align="center"><img src="docs/images/stitch.svg" width="100%" alt=""></p>
 
-Fusible web (paper-backed), fabric scraps, a garment to decorate (sweatshirts and tees are great), small sharp scissors, an iron and pressing cloth, and thread for a blanket or satin stitch. Stabilizer helps on stretchy knits.
+## What you will need
 
-Every PDF walks you through the steps on page 1, so you can start with no experience.
+Paper-backed fusible web, fabric scraps, a sweatshirt or tee to decorate, small sharp scissors, an iron and a pressing cloth, and thread for a blanket or satin stitch. Stabilizer helps on stretchy knits. Page 1 of every PDF walks you through the steps, so you can start with no experience.
 
-## 🎄 Every pattern comes with
+Every pattern includes a **PDF** (instructions, a placement guide and full-size tracing pages), an **SVG cut file** for cutting machines, and a preview picture with the finished size.
 
-- 📄 a **PDF**: instructions, a placement guide and full-size tracing pages
-- ✂️ an **SVG cut file** for cutting machines
-- 🖼️ a **preview picture**, with fabric ideas and the finished size
+New to applique? Start with [what applique is](docs/applique-basics.md). Want a pattern that lasts for years? See [making cardboard templates](docs/making-cardboard-templates.md).
 
-## 📚 New to applique?
+<p align="center"><img src="docs/images/stitch.svg" width="100%" alt=""></p>
 
-Start with [what applique is](docs/applique-basics.md), then the [printing guide](docs/printing-guide.md). Want a pattern that lasts for years? See [making cardboard templates](docs/making-cardboard-templates.md).
-
-## 🗂️ Browse by category
+## Browse by category
 
 <!-- INDEX:START -->
 | Category | Designs | Examples |
@@ -57,11 +55,8 @@ Start with [what applique is](docs/applique-basics.md), then the [printing guide
 20 designs in total. Full list with sizes and files: [templates/INDEX.md](templates/INDEX.md).
 <!-- INDEX:END -->
 
-## 💡 Good to know
+Some designs are for personal use only. When that applies, the design page says so at the top.
 
-- Please do not run fusible web through a **laser printer**. Print on plain paper and trace by hand. The [printing guide](docs/printing-guide.md) explains why.
-- Some designs are **for personal use only**. If that applies, the design page says so at the top.
+<p align="center"><img src="docs/images/stitch.svg" width="100%" alt=""></p>
 
----
-
-<sub>Maintaining this library? See the [developer guide](docs/developer-guide.md).</sub>
+<p align="center"><sub>Maintaining this library? See the <a href="docs/developer-guide.md">developer guide</a>.</sub></p>
