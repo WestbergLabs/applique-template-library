@@ -36,6 +36,7 @@ templates/
   everyday/            designs that suit any time of year
 docs/                  printing, applique basics, cardboard templates, adding a design
 tools/                 renderer and index builder
+studio/                persona and rules backup (redeploy on any machine or AI account)
 ```
 
 Each design lives in its own folder named for the design:
@@ -57,6 +58,10 @@ santa-hat-and-beard/
 3. Follow the instructions on page 1 of the PDF.
 
 More detail is in [docs/printing-guide.md](docs/printing-guide.md) and [docs/applique-basics.md](docs/applique-basics.md).
+
+## Redeploying the assistant
+
+The applique mentor persona and all rules used to build these templates are saved in [studio/](studio/README.md), so the workflow can be restored on any machine or AI account.
 
 ## Adding a design
 
