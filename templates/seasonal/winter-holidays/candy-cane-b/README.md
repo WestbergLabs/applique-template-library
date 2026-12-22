@@ -1,5 +1,7 @@
 # Candy Cane B
 
+**[⬇️ Download the PDF](candy-cane-b-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](candy-cane-b-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](../../../../GALLERY.md)
+
 5-piece raw-edge fusible applique from the free Craft Ideas Weekly Christmas sheet. **Personal use only. Not for resale. Not CC0.** See [the notice](../../../../third-party/craft-ideas-weekly/NOTICE.md).
 
 | | |

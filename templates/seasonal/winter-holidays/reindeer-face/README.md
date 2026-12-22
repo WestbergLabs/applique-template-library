@@ -1,5 +1,7 @@
 # Reindeer Face
 
+**[⬇️ Download the PDF](reindeer-face-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](reindeer-face-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](../../../../GALLERY.md)
+
 Four-piece raw-edge fusible applique reindeer for sweatshirts and tees. Two pale antlers sit under a tan head, topped with a red nose. Two black buttons make the eyes.
 
 | | |

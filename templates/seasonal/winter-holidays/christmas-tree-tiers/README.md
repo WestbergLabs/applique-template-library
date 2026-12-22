@@ -1,5 +1,7 @@
 # Christmas Tree Tiers
 
+**[⬇️ Download the PDF](christmas-tree-tiers-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](christmas-tree-tiers-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](../../../../GALLERY.md)
+
 4-piece raw-edge fusible applique from the free Craft Ideas Weekly Christmas sheet. **Personal use only. Not for resale. Not CC0.** See [the notice](../../../../third-party/craft-ideas-weekly/NOTICE.md).
 
 | | |

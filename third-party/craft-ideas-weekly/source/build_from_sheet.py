@@ -133,6 +133,8 @@ def build(slug, title, page, tuck, items, tags, pages):
     rows = "\n".join("| %d | %s | %s |" % (p["number"], p["name"], p["note"]) for p in pieces)
     (out / "README.md").write_text("""# %s
 
+**[⬇️ Download the PDF](%s-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](%s-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](%s)
+
 %d-piece raw-edge fusible applique from the free Craft Ideas Weekly Christmas sheet. **Personal use only. Not for resale. Not CC0.** See [the notice](%s).
 
 | | |
@@ -156,7 +158,7 @@ def build(slug, title, page, tuck, items, tags, pages):
 ## Notes
 - The source sheet shows only outlines. Stacking order and which piece tucks under which were set by me from the artwork. If a piece is on the wrong layer, change the order in `build_from_sheet.py` and rerun it.
 - Where pieces only butt together, nothing tucks under. Add 1/4 in under any edge you want to overlap.
-""" % (title, len(keys), os.path.relpath(NOTICE, out).replace(os.sep, "/"), W, H, len(keys), slug, slug, slug, slug, rows))
+""" % (title, slug, slug, os.path.relpath(ROOT / "GALLERY.md", out).replace(os.sep, "/"), len(keys), os.path.relpath(NOTICE, out).replace(os.sep, "/"), W, H, len(keys), slug, slug, slug, slug, rows))
     subprocess.run([sys.executable, str(ROOT / "tools" / "render_template.py"), str(out / "source" / "pattern.json")], check=True)
     return slug, len(keys), round(W, 1), round(H, 1)
 

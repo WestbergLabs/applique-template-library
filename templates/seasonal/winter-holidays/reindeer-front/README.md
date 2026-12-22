@@ -1,5 +1,7 @@
 # Reindeer Front
 
+**[⬇️ Download the PDF](reindeer-front-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](reindeer-front-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](../../../../GALLERY.md)
+
 6-piece raw-edge fusible applique from the free Craft Ideas Weekly Christmas sheet. **Personal use only. Not for resale. Not CC0.** See [the notice](../../../../third-party/craft-ideas-weekly/NOTICE.md).
 
 | | |

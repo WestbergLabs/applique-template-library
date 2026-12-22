@@ -1,5 +1,7 @@
 # Santa Hat and Beard
 
+**[⬇️ Download the PDF](santa-hat-and-beard-template.pdf?raw=true)** &nbsp;·&nbsp; [Cut file (SVG)](santa-hat-and-beard-pieces.svg?raw=true) &nbsp;·&nbsp; [Back to the gallery](../../../../GALLERY.md)
+
 Five-piece raw-edge fusible applique Santa for sweatshirts and sweaters.
 
 | | |

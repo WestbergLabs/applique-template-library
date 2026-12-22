@@ -1,8 +1,10 @@
-# Gallery
+# 🧵 Pattern Gallery
 
-Click a picture to open the design, its PDF and its sewing notes.
+Tap any picture to open its pattern. Each page has a big **Download the PDF** link at the top.
 
-## Florals and nature
+[Back to the home page](README.md)
+
+## ✨ Florals and nature
 
 <table>
 <tr>
@@ -10,7 +12,7 @@ Click a picture to open the design, its PDF and its sewing notes.
 </tr>
 </table>
 
-## Seasonal / Winter holidays
+## 🎄 Seasonal / Winter holidays
 
 <table>
 <tr>
