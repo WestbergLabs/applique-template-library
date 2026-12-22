@@ -129,7 +129,7 @@ def page_placement(c, d):
         c.setFillColor(HexColor(p["fill"])); c.setStrokeColor(black); c.setLineWidth(1)
         c.drawPath(draw_path(c, outline(d, p["key"], "fin"), tx, ty), fill=1, stroke=1)
     for p in pieces:
-        cx, cy = centroid(outline(d, p["key"], "fin")); cy += p.get("label_dy_in", 0) * 0.9
+        cx, cy = centroid(outline(d, p["key"], "fin")); cx += p.get("label_dx_in", 0); cy += p.get("label_dy_in", 0) * 0.9
         c.setFillColor(white if p.get("light_text") else black)
         c.setFont("Helvetica-Bold", 14); c.drawCentredString(tx(cx), ty(cy) - 5, str(p["number"]))
         c.setFont("Helvetica", 8); c.drawCentredString(tx(cx), ty(cy) - 16, p["name"])
@@ -171,7 +171,7 @@ def pages_tiles(c, d):
                 c.setDash(); c.setStrokeColor(black); c.setLineWidth(1.3)
                 c.drawPath(draw_path(c, outline(d, p["key"], "cut"), tx, ty), stroke=1, fill=0)
             for p in pieces:
-                cx, cy = centroid(outline(d, p["key"], "cut")); cy += p.get("label_dy_in", 0)
+                cx, cy = centroid(outline(d, p["key"], "cut")); cx += p.get("label_dx_in", 0); cy += p.get("label_dy_in", 0)
                 c.setFillColor(black); c.setFont("Helvetica-Bold", 15); c.drawCentredString(tx(cx), ty(cy) - 4, str(p["number"]))
                 c.setFont("Helvetica", 9); c.drawCentredString(tx(cx), ty(cy) - 16, "%s  (cut %d)" % (p["name"], p.get("qty", 1)))
                 c.setFont("Helvetica", 7.5); c.drawCentredString(tx(cx), ty(cy) - 26, p["fabric"])
@@ -194,7 +194,7 @@ def page_small(c, d):
         c.setDash(); c.setStrokeColor(black); c.setLineWidth(1.1)
         c.drawPath(draw_path(c, outline(d, p["key"], "cut"), tx, ty), stroke=1, fill=0)
     for p in pieces:
-        cx, cy = centroid(outline(d, p["key"], "cut")); cy += p.get("label_dy_in", 0)
+        cx, cy = centroid(outline(d, p["key"], "cut")); cx += p.get("label_dx_in", 0); cy += p.get("label_dy_in", 0)
         c.setFillColor(black); c.setFont("Helvetica-Bold", 13); c.drawCentredString(tx(cx), ty(cy) - 4, str(p["number"]))
         c.setFont("Helvetica", 8); c.drawCentredString(tx(cx), ty(cy) - 14, "%s (cut %d)" % (p["name"], p.get("qty", 1)))
     c.setFont("Helvetica", 8)

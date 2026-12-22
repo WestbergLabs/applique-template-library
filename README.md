@@ -15,6 +15,7 @@ Browse the gallery at the GitHub Pages site for this repo, or the index below.
 | Design | Category | Size (in) | Pieces | Difficulty | Files |
 |---|---|---|---|---|---|
 | [Christmas Tree with Star](templates/seasonal/winter-holidays/christmas-tree-with-star/) | Seasonal / Winter holidays | 9.2 x 12.0 | 7 | Medium | [PDF](templates/seasonal/winter-holidays/christmas-tree-with-star/christmas-tree-with-star-template.pdf) / [SVG](templates/seasonal/winter-holidays/christmas-tree-with-star/christmas-tree-with-star-pieces.svg) |
+| [Reindeer Face](templates/seasonal/winter-holidays/reindeer-face/) | Seasonal / Winter holidays | 10.1 x 12.0 | 4 | Easy | [PDF](templates/seasonal/winter-holidays/reindeer-face/reindeer-face-template.pdf) / [SVG](templates/seasonal/winter-holidays/reindeer-face/reindeer-face-pieces.svg) |
 | [Santa Hat and Beard](templates/seasonal/winter-holidays/santa-hat-and-beard/) | Seasonal / Winter holidays | 11.3 x 14.3 | 5 | Easy to medium | [PDF](templates/seasonal/winter-holidays/santa-hat-and-beard/santa-hat-and-beard-template.pdf) / [SVG](templates/seasonal/winter-holidays/santa-hat-and-beard/santa-hat-and-beard-pieces.svg) |
 <!-- INDEX:END -->
 
