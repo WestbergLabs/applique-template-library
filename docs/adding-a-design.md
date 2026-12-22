@@ -39,6 +39,9 @@ Copy the Santa design README. Record fabrics, finished size and any notes.
 ```
 python tools/build_index.py
 ```
+This updates the README category table, `templates/INDEX.md`, `GALLERY.md` and `index.html`. Do not edit them by hand.
+
+Designs traced from someone else's sheet are personal use only. Put the source sheet, the rebuild script and a notice under `third-party/`, add a `license` line to the design's `design.json`, and keep the repo private. See `third-party/craft-ideas-weekly/`.
 
 ## Tracing a design from a photo
 `templates/seasonal/winter-holidays/santa-hat-and-beard/source/photo-pipeline/` holds the scripts used for the Santa design. They are reference code: file paths are hardcoded and need editing for a new photo. The steps are:

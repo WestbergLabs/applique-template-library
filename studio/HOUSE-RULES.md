@@ -13,9 +13,15 @@ These rules sit on top of `SKILL.md`. They record the maker's printer, the repo 
 
 - Every design lives at `templates/<category>/<slug>/` with: `<slug>-template.pdf`, `<slug>-pieces.svg`, `preview.png`, `README.md`, `design.json`, and `source/pattern.json` plus the photo pipeline scripts used (`source/photo-pipeline/`).
 - `source/pattern.json` is the single source of truth. Never edit the PDF by hand. Edit `pattern.json` and re-render with `python tools/render_template.py <path-to-pattern.json>`.
-- After adding or changing a design, run `python tools/build_index.py` to rebuild the README index table and the `index.html` gallery.
-- License is CC0. Only add designs the maker owns or created.
+- After adding or changing a design, run `python tools/build_index.py`. It rebuilds the README category table, `templates/INDEX.md` (full list), `GALLERY.md` (preview grid) and `index.html` (filterable gallery). Never hand-edit those files, and never list every design in the README.
+- Category folders are `templates/<category>/<slug>/`. Winter holiday designs go in `seasonal/winter-holidays`, flowers in `florals-and-nature`. Set `category` in `design.json` to match the folder.
+- License is CC0 for the maker's own designs. Patterns traced from someone else's free or purchased sheet are personal use only. File them in the normal category folder, add a `license` line to `design.json`, and keep the source sheet, rebuild script and a `NOTICE.md` under `third-party/<source>/`. Remind the maker that the repo must be private while such designs are present, and do not push them to a public repo without the maker's explicit go-ahead.
+- Optional `pattern.json` fields: `label_dx_in` and `label_dy_in` (move a label), `placement_scale` (page 2 size), `number_only_labels` (tiny pieces). Designs that fit one tile need no `small_scale`.
 - `design.json` status values: `tested-print-pending` until a real print and fuse test is done, then `tested`.
+
+## Tracing from a line-art sheet
+
+When the source is a vector or line-art PDF (not a photo): render at 200 dpi, close the lines slightly, and take each enclosed white region as a piece. Scale is exact if the sheet was printed at 100%. Then set stacking order by hand from the artwork. Pieces that only butt together get no tuck-under. See `third-party/craft-ideas-weekly/source/build_from_sheet.py` for a working example.
 
 ## Lessons learned from the first designs
 
