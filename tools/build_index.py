@@ -51,7 +51,7 @@ def gallery_md(ds, cols=4):
     groups = {}
     for d in ds:
         groups.setdefault(d["category"], []).append(d)
-    EMOJI = {"winter": "🎄", "flower": "🌸", "valentine": "💝", "spring": "🐣", "summer": "🎆", "fall": "🎃", "animal": "🐾", "kid": "🧸", "sport": "⚽", "letter": "🔤"}
+    EMOJI = {"winter": "🎄", "floral": "🌸", "valentine": "💝", "spring": "🐣", "summer": "🎆", "fall": "🎃", "animal": "🐾", "kid": "🧸", "sport": "⚽", "letter": "🔤"}
     out = ["# 🧵 Pattern Gallery", "", "Tap any picture to open its pattern. Each page has a big **Download the PDF** link at the top.", "", "[Back to the home page](README.md)", ""]
     for cat, items in sorted(groups.items()):
         em = next((v for k, v in EMOJI.items() if k in cat.lower()), "✨")

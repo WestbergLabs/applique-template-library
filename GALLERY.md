@@ -4,7 +4,7 @@ Tap any picture to open its pattern. Each page has a big **Download the PDF** li
 
 [Back to the home page](README.md)
 
-## ✨ Florals and nature
+## 🌸 Florals and nature
 
 <table>
 <tr>
