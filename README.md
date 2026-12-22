@@ -7,33 +7,17 @@ Every design ships as:
 - an SVG cut file at true size for cutting machines
 - a preview image and a README with fabrics, finished size and notes
 
-Browse the gallery at the GitHub Pages site for this repo, or the index below.
+Browse the gallery on the GitHub Pages site for this repo, pick a category below, or see the [full list](templates/INDEX.md).
 
 ## Designs
 
 <!-- INDEX:START -->
-| Design | Category | Size (in) | Pieces | Difficulty | Files |
-|---|---|---|---|---|---|
-| [Scalloped Flower](templates/florals-and-nature/scalloped-flower/) | Florals and nature | 3.1 x 3.0 | 2 | Easy | [PDF](templates/florals-and-nature/scalloped-flower/scalloped-flower-template.pdf) / [SVG](templates/florals-and-nature/scalloped-flower/scalloped-flower-pieces.svg) |
-| [Bow A](templates/seasonal/winter-holidays/bow-a/) | Seasonal / Winter holidays | 2.3 x 1.5 | 1 | Easy | [PDF](templates/seasonal/winter-holidays/bow-a/bow-a-template.pdf) / [SVG](templates/seasonal/winter-holidays/bow-a/bow-a-pieces.svg) |
-| [Bow B](templates/seasonal/winter-holidays/bow-b/) | Seasonal / Winter holidays | 2.4 x 1.5 | 1 | Easy | [PDF](templates/seasonal/winter-holidays/bow-b/bow-b-template.pdf) / [SVG](templates/seasonal/winter-holidays/bow-b/bow-b-pieces.svg) |
-| [Candy Cane A](templates/seasonal/winter-holidays/candy-cane-a/) | Seasonal / Winter holidays | 3.4 x 3.3 | 5 | Medium | [PDF](templates/seasonal/winter-holidays/candy-cane-a/candy-cane-a-template.pdf) / [SVG](templates/seasonal/winter-holidays/candy-cane-a/candy-cane-a-pieces.svg) |
-| [Candy Cane B](templates/seasonal/winter-holidays/candy-cane-b/) | Seasonal / Winter holidays | 4.0 x 2.4 | 5 | Medium | [PDF](templates/seasonal/winter-holidays/candy-cane-b/candy-cane-b-template.pdf) / [SVG](templates/seasonal/winter-holidays/candy-cane-b/candy-cane-b-pieces.svg) |
-| [Christmas Tree Tiers](templates/seasonal/winter-holidays/christmas-tree-tiers/) | Seasonal / Winter holidays | 4.4 x 4.5 | 4 | Easy | [PDF](templates/seasonal/winter-holidays/christmas-tree-tiers/christmas-tree-tiers-template.pdf) / [SVG](templates/seasonal/winter-holidays/christmas-tree-tiers/christmas-tree-tiers-pieces.svg) |
-| [Christmas Tree with Star](templates/seasonal/winter-holidays/christmas-tree-with-star/) | Seasonal / Winter holidays | 9.2 x 12.0 | 7 | Medium | [PDF](templates/seasonal/winter-holidays/christmas-tree-with-star/christmas-tree-with-star-template.pdf) / [SVG](templates/seasonal/winter-holidays/christmas-tree-with-star/christmas-tree-with-star-pieces.svg) |
-| [Circle with Center](templates/seasonal/winter-holidays/circle-with-center/) | Seasonal / Winter holidays | 2.6 x 2.6 | 2 | Easy | [PDF](templates/seasonal/winter-holidays/circle-with-center/circle-with-center-template.pdf) / [SVG](templates/seasonal/winter-holidays/circle-with-center/circle-with-center-pieces.svg) |
-| [Gift Stack](templates/seasonal/winter-holidays/gift-stack/) | Seasonal / Winter holidays | 3.6 x 2.8 | 9 | Hard | [PDF](templates/seasonal/winter-holidays/gift-stack/gift-stack-template.pdf) / [SVG](templates/seasonal/winter-holidays/gift-stack/gift-stack-pieces.svg) |
-| [Large Ornament](templates/seasonal/winter-holidays/ornament-large/) | Seasonal / Winter holidays | 2.6 x 2.9 | 2 | Easy | [PDF](templates/seasonal/winter-holidays/ornament-large/ornament-large-template.pdf) / [SVG](templates/seasonal/winter-holidays/ornament-large/ornament-large-pieces.svg) |
-| [Small Ornament](templates/seasonal/winter-holidays/ornament-small/) | Seasonal / Winter holidays | 1.3 x 1.5 | 2 | Easy | [PDF](templates/seasonal/winter-holidays/ornament-small/ornament-small-template.pdf) / [SVG](templates/seasonal/winter-holidays/ornament-small/ornament-small-pieces.svg) |
-| [Reindeer Face](templates/seasonal/winter-holidays/reindeer-face/) | Seasonal / Winter holidays | 10.1 x 12.0 | 4 | Easy | [PDF](templates/seasonal/winter-holidays/reindeer-face/reindeer-face-template.pdf) / [SVG](templates/seasonal/winter-holidays/reindeer-face/reindeer-face-pieces.svg) |
-| [Reindeer Front](templates/seasonal/winter-holidays/reindeer-front/) | Seasonal / Winter holidays | 3.2 x 5.1 | 6 | Medium | [PDF](templates/seasonal/winter-holidays/reindeer-front/reindeer-front-template.pdf) / [SVG](templates/seasonal/winter-holidays/reindeer-front/reindeer-front-pieces.svg) |
-| [Reindeer Profile A](templates/seasonal/winter-holidays/reindeer-profile-a/) | Seasonal / Winter holidays | 3.7 x 5.2 | 5 | Medium | [PDF](templates/seasonal/winter-holidays/reindeer-profile-a/reindeer-profile-a-template.pdf) / [SVG](templates/seasonal/winter-holidays/reindeer-profile-a/reindeer-profile-a-pieces.svg) |
-| [Reindeer Profile B](templates/seasonal/winter-holidays/reindeer-profile-b/) | Seasonal / Winter holidays | 3.8 x 5.1 | 5 | Medium | [PDF](templates/seasonal/winter-holidays/reindeer-profile-b/reindeer-profile-b-template.pdf) / [SVG](templates/seasonal/winter-holidays/reindeer-profile-b/reindeer-profile-b-pieces.svg) |
-| [Santa Hat A](templates/seasonal/winter-holidays/santa-hat-a/) | Seasonal / Winter holidays | 4.0 x 4.4 | 3 | Easy | [PDF](templates/seasonal/winter-holidays/santa-hat-a/santa-hat-a-template.pdf) / [SVG](templates/seasonal/winter-holidays/santa-hat-a/santa-hat-a-pieces.svg) |
-| [Santa Hat and Beard](templates/seasonal/winter-holidays/santa-hat-and-beard/) | Seasonal / Winter holidays | 11.3 x 14.3 | 5 | Easy to medium | [PDF](templates/seasonal/winter-holidays/santa-hat-and-beard/santa-hat-and-beard-template.pdf) / [SVG](templates/seasonal/winter-holidays/santa-hat-and-beard/santa-hat-and-beard-pieces.svg) |
-| [Santa Hat B](templates/seasonal/winter-holidays/santa-hat-b/) | Seasonal / Winter holidays | 3.8 x 4.7 | 3 | Easy | [PDF](templates/seasonal/winter-holidays/santa-hat-b/santa-hat-b-template.pdf) / [SVG](templates/seasonal/winter-holidays/santa-hat-b/santa-hat-b-pieces.svg) |
-| [Patchwork Star](templates/seasonal/winter-holidays/star-patchwork/) | Seasonal / Winter holidays | 1.8 x 1.7 | 6 | Medium | [PDF](templates/seasonal/winter-holidays/star-patchwork/star-patchwork-template.pdf) / [SVG](templates/seasonal/winter-holidays/star-patchwork/star-patchwork-pieces.svg) |
-| [Stencil Tree](templates/seasonal/winter-holidays/stencil-tree/) | Seasonal / Winter holidays | 3.4 x 5.4 | 1 | Easy | [PDF](templates/seasonal/winter-holidays/stencil-tree/stencil-tree-template.pdf) / [SVG](templates/seasonal/winter-holidays/stencil-tree/stencil-tree-pieces.svg) |
+| Category | Designs | Examples |
+|---|---|---|
+| [Florals and nature](templates/florals-and-nature/) | 1 | Scalloped Flower |
+| [Seasonal / Winter holidays](templates/seasonal/winter-holidays/) | 19 | Bow A, Bow B, Candy Cane A, ... |
+
+20 designs in total. Full list with sizes and files: [templates/INDEX.md](templates/INDEX.md).
 <!-- INDEX:END -->
 
 ## Folder map
@@ -55,6 +39,7 @@ templates/
 docs/                  printing, applique basics, cardboard templates, adding a design
 tools/                 renderer and index builder
 studio/                persona and rules backup (redeploy on any machine or AI account)
+third-party/           source sheets, notices and rebuild scripts for patterns that are not CC0
 ```
 
 Each design lives in its own folder named for the design:
